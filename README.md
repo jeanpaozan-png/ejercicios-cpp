@@ -92,17 +92,9 @@ int main() {
 ```
 
 ---
-
 👤 Autor
 JEAN PAOLO ZAMBRANO
 
 📅 Fecha
-
 Junio 2026
 
-```
-
-
-
-¡Ya tienes tu README.md completo y profesional!
-```
